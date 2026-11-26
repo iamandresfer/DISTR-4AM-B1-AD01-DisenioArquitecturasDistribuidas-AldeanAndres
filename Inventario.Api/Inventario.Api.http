@@ -1,0 +1,62 @@
+@Inventario.Api_HostAddress = http://localhost:5115
+
+### LISTAR BODEGAS
+GET {{Inventario.Api_HostAddress}}/api/bodegas
+Accept: application/json
+
+### CREAR BODEGA
+POST {{Inventario.Api_HostAddress}}/api/bodegas
+Content-Type: application/json
+
+{
+  "nombre": "Bodega Central",
+  "ciudad": "Quito",
+  "direccion": "Av. Amazonas y Colon",
+  "estado": true
+}
+
+### LISTAR EXISTENCIAS
+GET {{Inventario.Api_HostAddress}}/api/existencias
+Accept: application/json
+
+### CREAR EXISTENCIA
+POST {{Inventario.Api_HostAddress}}/api/existencias
+Content-Type: application/json
+
+{
+  "idProducto": 1,
+  "idBodega": 1,
+  "stock": 25
+}
+
+### LISTAR MOVIMIENTOS
+GET {{Inventario.Api_HostAddress}}/api/movimientosinventario
+Accept: application/json
+
+### CREAR MOVIMIENTO
+POST {{Inventario.Api_HostAddress}}/api/movimientosinventario
+Content-Type: application/json
+
+{
+  "idProducto": 1,
+  "idBodega": 1,
+  "tipo": "ENTRADA",
+  "cantidad": 10,
+  "fecha": "2026-11-09T10:00:00"
+}
+
+### LISTAR RESERVAS
+GET {{Inventario.Api_HostAddress}}/api/reservasstock
+Accept: application/json
+
+### CREAR RESERVA
+POST {{Inventario.Api_HostAddress}}/api/reservasstock
+Content-Type: application/json
+
+{
+  "idProducto": 1,
+  "idBodega": 1,
+  "cantidad": 5,
+  "estado": "RESERVADO",
+  "fechaCreacion": "2026-11-09T10:00:00"
+}

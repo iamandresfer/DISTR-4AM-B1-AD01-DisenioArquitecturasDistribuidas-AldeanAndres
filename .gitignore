@@ -1,0 +1,44 @@
+# Archivos generados por .NET
+bin/
+obj/
+
+# Configuracion de Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Resultados de compilacion
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Oo]bj/
+[Bb]in/
+
+# Paquetes y cache
+*.nupkg
+packages/
+.nuget/
+
+# Archivos temporales
+*.tmp
+*.log
+*.cache
+*.pid
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.idea/
+*.swp
+*~
+
+# Enunciado oficial de la practica (no se incluye en la entrega)
+AD01_Aplicaciones_Distribuidas_Comercio_Multibodega.pdf

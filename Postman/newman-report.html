@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Reporte Newman - AD01 Distribuidas</title>
+<style>
+ body { font-family: Segoe UI, Arial, sans-serif; margin: 32px; color: #222; }
+ h1 { color: #1f4e79; }
+ .resumen { display: flex; gap: 16px; margin: 24px 0; }
+ .card { background: #f2f6fa; border: 1px solid #ccd6e0; border-radius: 8px; padding: 14px 20px; min-width: 150px; }
+ .card b { display: block; font-size: 26px; color: #1f4e79; }
+ table { border-collapse: collapse; width: 100%; font-size: 13px; }
+ th { background: #1f4e79; color: white; text-align: left; padding: 8px; }
+ td { border-bottom: 1px solid #ddd; padding: 6px 8px; }
+ tr.folder td { background: #dce6f1; font-weight: bold; }
+ .url { color: #555; word-break: break-all; }
+ .badge { padding: 2px 8px; border-radius: 10px; font-weight: bold; }
+ .ok { background: #d7f2d7; color: #176017; }
+ .fail { background: #f8d7d7; color: #a11; }
+ footer { margin-top: 24px; color: #666; font-size: 12px; }
+</style>
+</head>
+<body>
+<h1>Reporte de pruebas - AD01 Distribuidas</h1>
+<p>Coleccion: <b>AD01 Distribuidas - Comercio Multibodega</b></p>
+<div class="resumen">
+ <div class="card"><b>38</b> Requests</div>
+ <div class="card"><b>51</b> Aserciones</div>
+ <div class="card"><b>0</b> Fallos de asercion</div>
+ <div class="card"><b>0</b> Fallos generales</div>
+</div>
+<table>
+<thead><tr><th>Prueba</th><th>Metodo</th><th>URL</th><th>Resultado</th><th>Aserciones (OK / FAIL)</th></tr></thead>
+<tbody>
+<tr><td>Listar categorias</td><td>GET</td><td class='url'></td><td><span class='badge fail'>200 FAIL</span></td><td>0 / 2</td></tr><tr><td>Crear categoria</td><td>POST</td><td class='url'></td><td><span class='badge fail'>201 FAIL</span></td><td>0 / 1</td></tr><tr><td>Crear marca</td><td>POST</td><td class='url'></td><td><span class='badge fail'>201 FAIL</span></td><td>0 / 1</td></tr><tr><td>Crear producto</td><td>POST</td><td class='url'></td><td><span class='badge fail'>201 FAIL</span></td><td>0 / 1</td></tr><tr><td>Obtener producto</td><td>GET</td><td class='url'></td><td><span class='badge fail'>200 FAIL</span></td><td>0 / 2</td></tr><tr><td>Actualizar producto</td><td>PUT</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr><tr><td>Obtener producto inexistente</td><td>GET</td><td class='url'></td><td><span class='badge fail'>404 FAIL</span></td><td>0 / 1</td></tr><tr><td>Crear producto invalido</td><td>POST</td><td class='url'></td><td><span class='badge fail'>400 FAIL</span></td><td>0 / 1</td></tr><tr><td>Intentar eliminar categoria con producto</td><td>DELETE</td><td class='url'></td><td><span class='badge fail'>400 FAIL</span></td><td>0 / 1</td></tr><tr><td>Listar productos</td><td>GET</td><td class='url'></td><td><span class='badge fail'>200 FAIL</span></td><td>0 / 2</td></tr><tr><td>Listar bodegas</td><td>GET</td><td class='url'></td><td><span class='badge fail'>200 FAIL</span></td><td>0 / 2</td></tr><tr><td>Crear bodega</td><td>POST</td><td class='url'></td><td><span class='badge fail'>201 FAIL</span></td><td>0 / 1</td></tr><tr><td>Obtener bodega</td><td>GET</td><td class='url'></td><td><span class='badge fail'>200 FAIL</span></td><td>0 / 2</td></tr><tr><td>Crear existencia</td><td>POST</td><td class='url'></td><td><span class='badge fail'>201 FAIL</span></td><td>0 / 1</td></tr><tr><td>Crear movimiento</td><td>POST</td><td class='url'></td><td><span class='badge fail'>201 FAIL</span></td><td>0 / 1</td></tr><tr><td>Crear reserva</td><td>POST</td><td class='url'></td><td><span class='badge fail'>201 FAIL</span></td><td>0 / 1</td></tr><tr><td>Listar existencias</td><td>GET</td><td class='url'></td><td><span class='badge fail'>200 FAIL</span></td><td>0 / 2</td></tr><tr><td>Listar clientes</td><td>GET</td><td class='url'></td><td><span class='badge fail'>200 FAIL</span></td><td>0 / 2</td></tr><tr><td>Crear cliente</td><td>POST</td><td class='url'></td><td><span class='badge fail'>201 FAIL</span></td><td>0 / 1</td></tr><tr><td>Crear pedido</td><td>POST</td><td class='url'></td><td><span class='badge fail'>201 FAIL</span></td><td>0 / 2</td></tr><tr><td>Crear detalle</td><td>POST</td><td class='url'></td><td><span class='badge fail'>201 FAIL</span></td><td>0 / 2</td></tr><tr><td>Obtener pedido con total 500</td><td>GET</td><td class='url'></td><td><span class='badge fail'>200 FAIL</span></td><td>0 / 2</td></tr><tr><td>Actualizar detalle</td><td>PUT</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr><tr><td>Obtener pedido con total 750</td><td>GET</td><td class='url'></td><td><span class='badge fail'>200 FAIL</span></td><td>0 / 2</td></tr><tr><td>Crear pedido con cliente inexistente</td><td>POST</td><td class='url'></td><td><span class='badge fail'>400 FAIL</span></td><td>0 / 1</td></tr><tr><td>Crear detalle con pedido inexistente</td><td>POST</td><td class='url'></td><td><span class='badge fail'>400 FAIL</span></td><td>0 / 1</td></tr><tr><td>Listar pedidos</td><td>GET</td><td class='url'></td><td><span class='badge fail'>200 FAIL</span></td><td>0 / 2</td></tr><tr><td>Eliminar detalle</td><td>DELETE</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr><tr><td>Obtener pedido con total 0</td><td>GET</td><td class='url'></td><td><span class='badge fail'>200 FAIL</span></td><td>0 / 2</td></tr><tr><td>Eliminar pedido</td><td>DELETE</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr><tr><td>Eliminar cliente</td><td>DELETE</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr><tr><td>Eliminar reserva</td><td>DELETE</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr><tr><td>Eliminar movimiento</td><td>DELETE</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr><tr><td>Eliminar existencia</td><td>DELETE</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr><tr><td>Eliminar bodega</td><td>DELETE</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr><tr><td>Eliminar producto</td><td>DELETE</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr><tr><td>Eliminar marca</td><td>DELETE</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr><tr><td>Eliminar categoria</td><td>DELETE</td><td class='url'></td><td><span class='badge fail'>204 FAIL</span></td><td>0 / 1</td></tr>
+</tbody>
+</table>
+<footer>Generado el 26/11/2026 11:04 a partir del resultado de Newman.</footer>
+</body>
+</html>

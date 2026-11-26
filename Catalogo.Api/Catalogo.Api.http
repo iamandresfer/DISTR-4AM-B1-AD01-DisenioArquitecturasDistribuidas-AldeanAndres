@@ -1,0 +1,46 @@
+@Catalogo.Api_HostAddress = http://localhost:5290
+
+### LISTAR CATEGORIAS
+GET {{Catalogo.Api_HostAddress}}/api/categorias
+Accept: application/json
+
+### CREAR CATEGORIA
+POST {{Catalogo.Api_HostAddress}}/api/categorias
+Content-Type: application/json
+
+{
+  "nombre": "Tecnologia",
+  "descripcion": "Productos tecnologicos",
+  "estado": true
+}
+
+### LISTAR MARCAS
+GET {{Catalogo.Api_HostAddress}}/api/marcas
+Accept: application/json
+
+### CREAR MARCA
+POST {{Catalogo.Api_HostAddress}}/api/marcas
+Content-Type: application/json
+
+{
+  "nombre": "Samsung",
+  "paisOrigen": "Corea del Sur",
+  "estado": true
+}
+
+### LISTAR PRODUCTOS
+GET {{Catalogo.Api_HostAddress}}/api/productos
+Accept: application/json
+
+### CREAR PRODUCTO
+POST {{Catalogo.Api_HostAddress}}/api/productos
+Content-Type: application/json
+
+{
+  "idCategoria": 1,
+  "idMarca": 1,
+  "nombre": "Monitor Samsung 24 pulgadas",
+  "sku": "MON-SAM-24",
+  "precio": 250.00,
+  "estado": true
+}

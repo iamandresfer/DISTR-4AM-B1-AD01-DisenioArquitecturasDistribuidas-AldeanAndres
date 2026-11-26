@@ -1,0 +1,49 @@
+@Pedidos.Api_HostAddress = http://localhost:5001
+
+### LISTAR CLIENTES
+GET {{Pedidos.Api_HostAddress}}/api/clientes
+Accept: application/json
+
+### CREAR CLIENTE
+POST {{Pedidos.Api_HostAddress}}/api/clientes
+Content-Type: application/json
+
+{
+  "nombres": "Andres Aldean",
+  "cedula": "1712345678",
+  "correo": "andres@correo.com",
+  "estado": true
+}
+
+### LISTAR PEDIDOS
+GET {{Pedidos.Api_HostAddress}}/api/pedidos
+Accept: application/json
+
+### CREAR PEDIDO
+POST {{Pedidos.Api_HostAddress}}/api/pedidos
+Content-Type: application/json
+
+{
+  "idCliente": 1,
+  "fecha": "2026-11-09T10:00:00",
+  "estado": "PENDIENTE"
+}
+
+### LISTAR DETALLES
+GET {{Pedidos.Api_HostAddress}}/api/detallespedido
+Accept: application/json
+
+### CREAR DETALLE
+POST {{Pedidos.Api_HostAddress}}/api/detallespedido
+Content-Type: application/json
+
+{
+  "idPedido": 1,
+  "idProducto": 1,
+  "cantidad": 2,
+  "precioUnitario": 250.00
+}
+
+### CONSULTAR PEDIDO CON TOTAL CALCULADO
+GET {{Pedidos.Api_HostAddress}}/api/pedidos/1
+Accept: application/json
